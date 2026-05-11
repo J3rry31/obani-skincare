@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obani Skin Clinic | Dermatology & Aesthetics | Port Harcourt</title>
+    <meta name="description" content="Expert dermatology and aesthetic care in Port Harcourt. Personalized skin treatments, acne management, hyperpigmentation, skin rejuvenation by trusted medical professionals.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&amp;family=Inter:wght@400;500;600&amp;display=swap');
+        
+        :root {
+            --primary: #0A3D3A;
+        }
+        
+        .tail-container {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        
+        .heading-font {
+            font-family: 'Playfair Display', sans-serif;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(10, 61, 58, 0.65), rgba(10, 61, 58, 0.65)), url('https://picsum.photos/id/1015/2000/1200');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .nav-link {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .nav-link:hover {
+            color: #C9A66B;
+            transform: translateY(-2px);
+        }
+
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgb(10 61 58 / 0.15);
+        }
+
+        .section-header {
+            position: relative;
+        }
+        
+        .section-header:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 2px;
+            background: #C9A66B;
+            bottom: -8px;
+            left: 0;
+        }
+    </style>
+</head>
+<body class="tail-container bg-[#F8F5F1] text-neutral-800 overflow-x-hidden">
+    <!-- NAVBAR -->
+    <nav class="bg-white border-b border-neutral-100 sticky top-0 z-50">
+        <div class="max-w-screen-2xl mx-auto">
+            <div class="flex justify-between items-center px-8 py-6">
+                <!-- Logo -->
+                <div class="flex items-center gap-x-3">
+                    <div class="w-9 h-9 bg-[#0A3D3A] rounded-2xl flex items-center justify-center text-white font-bold text-2xl leading-none pt-0.5">O</div>
+                    <div>
+                        <span class="heading-font text-2xl tracking-tighter font-semibold text-[#0A3D3A]">Obani</span>
+                        <span class="block text-[10px] text-neutral-500 -mt-1 tracking-[1px]">SKIN CLINIC</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-x-10 text-sm font-medium">
+                    <a href="#services" onclick="smoothScrollTo('services')" class="nav-link text-neutral-700">Services</a>
+                    <a href="#about" onclick="smoothScrollTo('about')" class="nav-link text-neutral-700">Our Approach</a>
+                    <a href="#results" onclick="smoothScrollTo('results')" class="nav-link text-neutral-700">Results</a>
+                    <a href="#journal" onclick="smoothScrollTo('journal')" class="nav-link text-neutral-700">Journal</a>
+                </div>
+
+                <div class="flex items-center gap-x-4">
+                    <a href="https://wa.me/2340000000000" target="_blank" 
+                       class="flex items-center gap-x-2 bg-[#0A3D3A] text-white text-sm font-medium px-6 py-3.5 rounded-3xl hover:bg-[#0A3D3A]/90 transition-colors">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <button onclick="showBookingModal()"
+                            class="border border-[#0A3D3A] text-[#0A3D3A] hover:bg-[#0A3D3A] hover:text-white px-7 py-3.5 rounded-3xl text-sm font-medium transition-all">
+                        Book Consultation
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero-bg h-screen flex items-center relative">
+        <div class="max-w-screen-2xl mx-auto px-8 md:px-16 grid md:grid-cols-12 gap-12 items-center h-full">
+            <div class="md:col-span-7">
+                <div class="max-w-2xl">
+                    <div class="inline-flex items-center gap-x-2 bg-white/90 backdrop-blur-md px-5 py-2 rounded-3xl text-xs tracking-widest font-medium mb-6">
+                        <div class="w-2 h-2 bg-emerald-500 rounded-full animate-pulse"></div>
+                        PORT HARCOURT • RIVERS STATE
+                    </div>
+                    
+                    <h1 class="heading-font text-6xl md:text-7xl leading-[1.05] tracking-tighter text-white">
+                        Healthy skin.<br>Expert care.
+                    </h1>
+                    
+                    <p class="mt-6 text-xl text-white/90 max-w-md">
+                        Medical dermatology and aesthetic treatments grounded in science and delivered with precision in Port Harcourt.
+                    </p>
+                    
+                    <div class="mt-10 flex flex-wrap gap-4">
+                        <button onclick="showBookingModal()" 
+                                class="bg-white text-[#0A3D3A] font-medium px-10 py-6 rounded-3xl text-lg hover:scale-105 active:scale-95 transition-all shadow-xl">
+                            Schedule Consultation
+                        </button>
+                        <a href="#services" onclick="smoothScrollTo('services')"
+                           class="border border-white/70 text-white font-medium px-8 py-6 rounded-3xl text-lg hover:bg-white/10 transition-all">
+                            Explore Treatments
+                        </a>
+                    </div>
+
+                    <!-- Trust signals -->
+                    <div class="mt-16 flex items-center gap-x-12 text-white">
+                        <div>
+                            <div class="flex items-center gap-x-1 text-3xl font-semibold">
+                                4.8
+                                <span class="text-amber-400 text-2xl">★</span>
+                            </div>
+                            <div class="text-sm tracking-wider">Google Rating</div>
+                        </div>
+                        <div class="h-9 w-px bg-white/30"></div>
+                        <div>
+                            <div class="text-sm uppercase tracking-widest">Dermatologist-led</div>
+                            <div class="text-xs text-white/70">Port Harcourt</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Right side visual -->
+            <div class="hidden md:block md:col-span-5 relative">
+                <div class="absolute -right-12 bottom-12 bg-white rounded-3xl p-8 shadow-2xl max-w-xs">
+                    <div class="flex gap-x-4 items-center">
+                        <div class="w-12 h-12 bg-[#F8F5F1] rounded-2xl flex items-center justify-center text-3xl">🧴</div>
+                        <div>
+                            <div class="font-medium">Next available</div>
+                            <div class="text-emerald-600 text-sm">Tomorrow • 10:00 AM</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-12 left-1/2 flex flex-col items-center text-white/70 text-xs tracking-widest">
+            <div class="mb-2">SCROLL TO DISCOVER</div>
+            <i class="fa-solid fa-chevron-down animate-bounce"></i>
+        </div>
+    </header>
+
+    <!-- TRUST BAR -->
+    <div class="bg-white py-8 border-b">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="flex flex-wrap justify-center items-center gap-x-16 gap-y-8 opacity-75">
+                <div class="flex items-center gap-x-3">
+                    <i class="fa-solid fa-user-md text-3xl text-[#0A3D3A]"></i>
+                    <div>
+                        <div class="text-xs uppercase tracking-widest">Led by</div>
+                        <div class="font-medium text-sm">Board-certified Dermatologists</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-x-3">
+                    <i class="fa-solid fa-flask text-3xl text-[#0A3D3A]"></i>
+                    <div>
+                        <div class="text-xs uppercase tracking-widest">Evidence-based</div>
+                        <div class="font-medium text-sm">Modern protocols</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-x-3">
+                    <i class="fa-solid fa-heart-pulse text-3xl text-[#0A3D3A]"></i>
+                    <div>
+                        <div class="text-xs uppercase tracking-widest">Personalized</div>
+                        <div class="font-medium text-sm">For every skin type</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-28 bg-white">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="flex justify-between items-end mb-16">
+                <div>
+                    <span class="uppercase text-xs tracking-[2px] font-medium text-amber-700">Our Expertise</span>
+                    <h2 class="heading-font text-5xl tracking-tighter mt-2">Medical + Aesthetic Dermatology</h2>
+                </div>
+                <a href="#" onclick="showBookingModal()" 
+                   class="hidden md:flex items-center gap-x-3 group">
+                    <span class="text-sm font-medium">View all treatments</span>
+                    <div class="w-8 h-8 rounded-2xl bg-neutral-100 flex items-center justify-center group-hover:bg-[#0A3D3A] group-hover:text-white transition-colors">
+                        →
+                    </div>
+                </a>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Medical -->
+                <div class="service-card bg-[#F8F5F1] rounded-3xl p-10">
+                    <div class="uppercase text-xs tracking-widest mb-6 text-emerald-700 font-medium">Medical Dermatology</div>
+                    <ul class="space-y-6 text-lg">
+                        <li class="flex gap-x-4"><span class="text-[#0A3D3A] font-medium">•</span> Acne &amp; Scarring Treatment</li>
+                        <li class="flex gap-x-4"><span class="text-[#0A3D3A] font-medium">•</span> Hyperpigmentation &amp; Melasma</li>
+                        <li class="flex gap-x-4"><span class="text-[#0A3D3A] font-medium">•</span> Eczema, Rosacea &amp; Dermatitis</li>
+                        <li class="flex gap-x-4"><span class="text-[#0A3D3A] font-medium">•</span> Skin Cancer Screening</li>
+                        <li class="flex gap-x-4"><span class="text-[#0A3D3A] font-medium">•</span> Personalized Skin Assessments</li>
+                    </ul>
+                    <button onclick="showBookingModal()" 
+                            class="mt-12 w-full py-6 border border-neutral-300 hover:border-[#0A3D3A] rounded-3xl text-sm font-medium transition-colors">
+                        Begin Medical Consultation
+                    </button>
+                </div>
+
+                <!-- Aesthetic -->
+                <div class="service-card bg-[#0A3D3A] text-white rounded-3xl p-10 relative">
+                    <div class="absolute -top-4 right-8 bg-amber-400 text-[#0A3D3A] text-xs font-medium px-6 py-2 rounded-3xl">Most Popular</div>
+                    <div class="uppercase text-xs tracking-widest mb-6 text-amber-300 font-medium">Aesthetic Dermatology</div>
+                    <ul class="space-y-6 text-lg">
+                        <li class="flex gap-x-4"><span class="text-amber-400 font-medium">•</span> Skin Rejuvenation</li>
+                        <li class="flex gap-x-4"><span class="text-amber-400 font-medium">•</span> Chemical Peels &amp; Resurfacing</li>
+                        <li class="flex gap-x-4"><span class="text-amber-400 font-medium">•</span> Texture &amp; Glow Enhancement</li>
+                        <li class="flex gap-x-4"><span class="text-amber-400 font-medium">•</span> Anti-ageing Injectables</li>
+                        <li class="flex gap-x-4"><span class="text-amber-400 font-medium">•</span> Microneedling &amp; RF</li>
+                    </ul>
+                    <button onclick="showBookingModal()" 
+                            class="mt-12 w-full py-6 bg-white text-[#0A3D3A] rounded-3xl text-sm font-medium hover:bg-amber-100 transition-colors">
+                        Discover Aesthetic Options
+                    </button>
+                </div>
+
+                <!-- Guidance -->
+                <div class="service-card bg-[#F8F5F1] rounded-3xl p-10">
+                    <div class="uppercase text-xs tracking-widest mb-6 text-emerald-700 font-medium">Skin Health Guidance</div>
+                    <ul class="space-y-6 text-lg">
+                        <li class="flex gap-x-4"><span class="text-[#0A3D3A] font-medium">•</span> Skincare Routine Design</li>
+                        <li class="flex gap-x-4"><span class="text-[#0A3D3A] font-medium">•</span> Product Recommendations</li>
+                        <li class="flex gap-x-4"><span class="text-[#0A3D3A] font-medium">•</span> Preventive Aging Protocols</li>
+                        <li class="flex gap-x-4"><span class="text-[#0A3D3A] font-medium">•</span> Long-term Skin Maintenance</li>
+                    </ul>
+                    <button onclick="showBookingModal()" 
+                            class="mt-12 w-full py-6 border border-neutral-300 hover:border-[#0A3D3A] rounded-3xl text-sm font-medium transition-colors">
+                        Get Your Skin Plan
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section id="about" class="py-28 bg-[#0A3D3A] text-white">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="grid md:grid-cols-12 gap-20 items-center">
+                <div class="md:col-span-5">
+                    <img src="https://picsum.photos/id/1016/800/1100" alt="Obani Skin Clinic interior" 
+                         class="rounded-3xl shadow-2xl">
+                </div>
+                <div class="md:col-span-7">
+                    <span class="uppercase tracking-[2px] text-amber-300 text-sm">Our Philosophy</span>
+                    <h2 class="heading-font text-6xl leading-none tracking-tighter mt-4 max-w-lg">
+                        Skin health is not a trend. It is a lifelong practice.
+                    </h2>
+                    
+                    <div class="mt-12 max-w-lg space-y-10">
+                        <div class="flex gap-8">
+                            <div class="text-5xl font-light text-amber-300">01</div>
+                            <div>
+                                <div class="font-medium text-xl">Every skin tells a different story</div>
+                                <div class="text-white/70 mt-3">We create truly personalized treatment plans based on detailed clinical assessment, not cookie-cutter protocols.</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-8">
+                            <div class="text-5xl font-light text-amber-300">02</div>
+                            <div>
+                                <div class="font-medium text-xl">Medical expertise first</div>
+                                <div class="text-white/70 mt-3">Our dermatologists combine clinical training with the latest aesthetic innovations for safe, effective outcomes.</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-8">
+                            <div class="text-5xl font-light text-amber-300">03</div>
+                            <div>
+                                <div class="font-medium text-xl">Long-term confidence</div>
+                                <div class="text-white/70 mt-3">We focus on sustainable skin health rather than temporary fixes.</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-16 pt-12 border-t border-white/20 flex items-center gap-x-6">
+                        <div class="text-sm">Meet our lead dermatologist</div>
+                        <div class="h-px flex-1 bg-white/20"></div>
+                        <button onclick="showBookingModal()" 
+                                class="px-8 py-4 border border-white/60 hover:bg-white hover:text-[#0A3D3A] rounded-3xl text-sm transition-all">
+                            Book with Dr. Obani
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF -->
+    <section id="results" class="py-28">
+        <div class="max-w-screen-2xl mx-auto px-8">
+            <div class="text-center mb-16">
+                <span class="px-5 py-2 bg-amber-100 text-amber-800 rounded-3xl text-xs font-medium">Real patients. Real results.</span>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-3xl">
+                    <div class="italic text-neutral-600">"My melasma has improved dramatically after 3 months. The team explained everything clearly and adjusted my plan based on how my skin responded."</div>
+                    <div class="mt-10 flex items-center gap-x-4">
+                        <div class="w-11 h-11 bg-neutral-200 rounded-2xl"></div>
+                        <div>
+                            <div class="font-medium">Chidinma O.</div>
+                            <div class="text-xs text-neutral-500">Port Harcourt • 4 months ago</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl">
+                    <div class="italic text-neutral-600">"Professional, clean, and results-driven. My acne is finally under control and my skin texture has never been better."</div>
+                    <div class="mt-10 flex items-center gap-x-4">
+                        <div class="w-11 h-11 bg-neutral-200 rounded-2xl"></div>
+                        <div>
+                            <div class="font-medium">Emmanuel K.</div>
+                            <div class="text-xs text-neutral-500">Rivers State • 2 months ago</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-8 rounded-3xl">
+                    <div class="italic text-neutral-600">"The consultation was thorough. I finally understand my skin type and have a routine that actually works for me."</div>
+                    <div class="mt-10 flex items-center gap-x-4">
+                        <div class="w-11 h-11 bg-neutral-200 rounded-2xl"></div>
+                        <div>
+                            <div class="font-medium">Adaora N.</div>
+                            <div class="text-xs text-neutral-500">PH • 5 months ago</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <div class="bg-[#0A3D3A] py-24 text-white">
+        <div class="max-w-screen-2xl mx-auto px-8 text-center">
+            <div class="max-w-2xl mx-auto">
+                <h2 class="heading-font text-5xl tracking-tighter">Ready to invest in your skin health?</h2>
+                <p class="mt-6 text-lg text-white/70">Begin with a comprehensive consultation at our Port Harcourt clinic.</p>
+                
+                <div class="mt-12 flex flex-col sm:flex-row gap-6 justify-center">
+                    <button onclick="showBookingModal()" 
+                            class="bg-white text-[#0A3D3A] px-16 py-8 rounded-3xl text-lg font-medium hover:bg-amber-100 transition-all">
+                        Book Your Consultation
+                    </button>
+                    <a href="https://wa.me/2340000000000" target="_blank"
+                       class="border border-white/40 hover:border-white px-12 py-8 rounded-3xl text-lg font-medium flex items-center justify-center gap-x-3">
+                        <i class="fa-brands fa-whatsapp text-xl"></i>
+                        <span>Message us on WhatsApp</span>
+                    </a>
+                </div>
+                
+                <div class="mt-8 text-xs text-white/50">Limited slots available each week • Same-day virtual options for initial assessment</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <footer id="contact" class="bg-white pt-20 pb-12">
+        <div class="max-w-screen-2xl mx-auto px-8 grid md:grid-cols-12 gap-16">
+            <div class="md:col-span-5">
+                <div class="flex items-center gap-x-3">
+                    <div class="w-9 h-9 bg-[#0A3D3A] rounded-2xl flex items-center justify-center text-white font-bold text-2xl">O</div>
+                    <span class="heading-font text-3xl tracking-tighter text-[#0A3D3A]">Obani Skin Clinic</span>
+                </div>
+                
+                <div class="mt-8 text-neutral-600 max-w-xs">
+                    A modern dermatology and aesthetic clinic committed to evidence-based skin health in Port Harcourt, Rivers State.
+                </div>
+                
+                <div class="mt-12">
+                    <div class="text-xs uppercase tracking-widest">Visit us</div>
+                    <div class="mt-3 leading-relaxed">
+                        12 Trans Amadi Road<br>
+                        Opposite NDDC Office<br>
+                        Port Harcourt, Rivers State
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-3">
+                <div class="text-xs uppercase tracking-widest mb-6">Contact</div>
+                <div class="space-y-6">
+                    <a href="tel:+2348030000000" class="block font-medium">+234 803 000 0000</a>
+                    <a href="https://wa.me/2348030000000" target="_blank" class="block font-medium flex items-center gap-x-2">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <div class="pt-6">
+                        <div class="text-xs uppercase tracking-widest">Hours</div>
+                        <div class="mt-4 text-sm space-y-1">
+                            <div>Mon — Fri: 9:00 AM – 6:00 PM</div>
+                            <div>Saturday: 10:00 AM – 3:00 PM</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:col-span-4">
+                <div class="bg-neutral-100 rounded-3xl aspect-video flex items-center justify-center text-neutral-400">
+                    <!-- Embed map placeholder -->
+                    <div class="text-center">
+                        <i class="fa-solid fa-map text-4xl mb-4"></i>
+                        <div class="text-sm">Interactive Map</div>
+                        <div class="text-xs">Port Harcourt Location</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="text-center text-xs text-neutral-400 mt-24">
+            © 2026 Obani Skin Clinic. All Rights Reserved. • Port Harcourt, Nigeria
+        </div>
+    </footer>
+
+    <!-- BOOKING MODAL -->
+    <div id="bookingModal" class="hidden fixed inset-0 bg-black/70 flex items-center justify-center z-[100]">
+        <div class="bg-white max-w-lg w-full mx-4 rounded-3xl overflow-hidden">
+            <div class="px-8 pt-8 pb-6 border-b flex items-center justify-between">
+                <div class="font-semibold text-xl">Book Consultation</div>
+                <button onclick="hideBookingModal()" class="text-3xl leading-none text-neutral-400 hover:text-black">×</button>
+            </div>
+            
+            <div class="p-8 space-y-8">
+                <div>
+                    <label class="block text-xs uppercase tracking-widest mb-2">Preferred Date</label>
+                    <input type="date" class="w-full border rounded-2xl px-6 py-5 focus:outline-none focus:border-[#0A3D3A]">
+                </div>
+                
+                <div class="grid grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest mb-2">Time</label>
+                        <select class="w-full border rounded-2xl px-6 py-5 focus:outline-none focus:border-[#0A3D3A]">
+                            <option>10:00 AM</option>
+                            <option>11:30 AM</option>
+                            <option>2:00 PM</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest mb-2">Service Type</label>
+                        <select class="w-full border rounded-2xl px-6 py-5 focus:outline-none focus:border-[#0A3D3A]">
+                            <option>Medical Consultation</option>
+                            <option>Aesthetic Assessment</option>
+                            <option>Skin Analysis + Plan</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <button onclick="submitFakeBooking()" 
+                        class="w-full bg-[#0A3D3A] text-white py-7 rounded-3xl font-medium text-lg">
+                    Confirm Appointment
+                </button>
+                
+                <div class="text-center text-xs text-neutral-500">
+                    A member of our team will confirm within 2 hours
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function smoothScrollTo(sectionId) {
+            const element = document.getElementById(sectionId);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+        
+        function showBookingModal() {
+            document.getElementById('bookingModal').classList.remove('hidden');
+            document.getElementById('bookingModal').classList.add('flex');
+        }
+        
+        function hideBookingModal() {
+            const modal = document.getElementById('bookingModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+        
+        function submitFakeBooking() {
+            alert("Thank you! Your consultation request has been received. Our team will contact you shortly.");
+            hideBookingModal();
+        }
+        
+        // Tailwind script already included via CDN
+        console.log('%cObani Skin Clinic — Premium Dermatology Website Ready', 'color:#0A3D3A; font-family:monospace; font-size:13px');
+    </script>
+</body>
+</html>
